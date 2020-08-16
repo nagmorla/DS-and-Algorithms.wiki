@@ -1,0 +1,8 @@
+This is learning path for Data structures and Algorithms 
+
+Timings: Every Day - 6:30 AM IST to 7:30 AM IST
+
+Learning Content:
+Data Structures:
+Arrays
+Linked List
