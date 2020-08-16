@@ -33,8 +33,8 @@ Proposed learning path for ...
 
 ** https://www.geeksforgeeks.org/linear-search/[Linear Search]
 ** https://www.geeksforgeeks.org/binary-search/[Binary Search]
-https://www.geeksforgeeks.org/interpolation-search/[Interpolation Search]
-https://www.geeksforgeeks.org/count-number-of-occurrences-or-frequency-in-a-sorted-array/[Count number of occurrences]
-https://www.geeksforgeeks.org/k-largestor-smallest-elements-in-an-array/[k largest(or smallest) element]
-https://www.geeksforgeeks.org/find-a-pair-with-the-given-difference/[Find a pair with the given difference]
-https://www.geeksforgeeks.org/find-the-k-most-frequent-words-from-a-file/[Most frequent words from a file]
+** https://www.geeksforgeeks.org/interpolation-search/[Interpolation Search]
+** https://www.geeksforgeeks.org/count-number-of-occurrences-or-frequency-in-a-sorted-array/[Count number of occurrences]
+** https://www.geeksforgeeks.org/k-largestor-smallest-elements-in-an-array/[k largest(or smallest) element]
+** https://www.geeksforgeeks.org/find-a-pair-with-the-given-difference/[Find a pair with the given difference]
+** https://www.geeksforgeeks.org/find-the-k-most-frequent-words-from-a-file/[Most frequent words from a file]
