@@ -1,11 +1,5 @@
 # AIM: Learn and Feel DS, Alg & System Architecture.
 
-## Execution
- Meet everyday and share ideas.
- Practice and feel the things
-
-Timings: Every Day - 6:30 AM IST to 7:30 AM IST
-
 Proposed learning path for ...
 
   Software Modeling and UML
