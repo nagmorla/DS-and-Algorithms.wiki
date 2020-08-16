@@ -26,11 +26,12 @@ Proposed learning path for ...
   Binary Search Trees
   Heaps
   Graphs
+  Trees
+  BFS & DFS
   Search Algorithms
   Sorting Algorithms
 
-** Search Algoriths 
-
+## Search Algoriths 
 ** https://www.geeksforgeeks.org/linear-search/[Linear Search]
 ** https://www.geeksforgeeks.org/binary-search/[Binary Search]
 ** https://www.geeksforgeeks.org/interpolation-search/[Interpolation Search]
@@ -38,3 +39,12 @@ Proposed learning path for ...
 ** https://www.geeksforgeeks.org/k-largestor-smallest-elements-in-an-array/[k largest(or smallest) element]
 ** https://www.geeksforgeeks.org/find-a-pair-with-the-given-difference/[Find a pair with the given difference]
 ** https://www.geeksforgeeks.org/find-the-k-most-frequent-words-from-a-file/[Most frequent words from a file]
+
+
+## Sorting Algorithms
+** https://www.geeksforgeeks.org/bubble-sort/[Bubble Sort]
+** https://www.geeksforgeeks.org/insertion-sort/[Insertion Sort]
+** https://www.geeksforgeeks.org/quick-sort/[QuickSort]
+** https://www.geeksforgeeks.org/merge-sort/[Merge Sort]
+** https://www.geeksforgeeks.org/heap-sort/[Heap Sort]
+** https://www.geeksforgeeks.org/bucket-sort-2/[Bucket Sort]
