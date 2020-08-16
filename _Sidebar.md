@@ -1,1 +1,2 @@
-Side bar content
+* Page1
+* Page2
