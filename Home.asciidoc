@@ -1,0 +1,25 @@
+Proposed learning path for ...
+
+  Software Modeling and UML
+  System Design
+  Documentation
+  Data structures and Algorithms 
+
+Timings: Every Day - 6:30 AM IST to 7:30 AM IST
+
+**Data Structures:**
+
+
+   Time complexity -    Big O(Worst), Sigma(Best), Theta(Avg) Notations
+   Space complexity
+   Arrays
+   Linked List
+   Stacks 
+   Queues
+   Recursion
+   Binary Search Trees
+   Heaps
+   Graphs
+   Search Algorithms
+   Sorting Algorithms
+   
