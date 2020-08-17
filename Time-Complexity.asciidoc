@@ -72,7 +72,8 @@ Now lets take a look into the bubble sort.
   
 Observe that we have break the outer for loop if no elements got swapped inside inner for loop. It means, input array is already sorted.
 
-** So when array is already sorted, best case time complexity(Omega) is  Ω(n) not  Ω(n^2). ** Worst case and averages cases are O(n^2) and Θ(n^2)
+So  ** when array is already sorted, best case time complexity(Omega) is  Ω(n) not  Ω(n^2). ** 
+Worst case and averages cases are O(n^2) and Θ(n^2)
 
 
 ----
