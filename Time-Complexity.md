@@ -1,1 +1,0 @@
-We can represent time complexity in Big-O, Sigma and Theta notations.  
