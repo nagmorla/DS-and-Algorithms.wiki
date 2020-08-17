@@ -1,0 +1,6 @@
+Linked List is a linear data structure. Linked list elements are ** not stored ** at a contiguous location like arrays; the elements are linked using pointers.
+
+-> ** Compare Arrays and Linked List **
+
+
+-> ** Time complexity of Linked List **
