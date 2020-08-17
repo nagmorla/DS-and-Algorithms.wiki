@@ -18,10 +18,15 @@ Time complexity for below code is O(n^2)
     }
    } 
 Explanation: The statement inside for loops executes n^2 times.
+
 When i=0: Inner loop executes for n times
+
 When i=1: Inner loop executes for n times
+
 When i=2: Inner loop executes for n times
 .
 .
+
 When i=n-1: Inner loop executes for n times
+
 So the time complexity is O(n*n)  => O(n^2)
