@@ -1,0 +1,82 @@
+We can represent time complexity in Big-O, Omega - Ω(n) and Theta - Θ(n) notations. These are called ** asymptotic notations **.
+
+Time complexity is not the time taken by a piece of code run. It is ** number of times ** a statement/block executes.
+
+Example: Time complexity for below code is O(n)
+
+ for(int i=0; i<n; i++) {
+    //Do some computation/assignments
+    int val=10*i;
+    print(val);
+   } 
+
+Time complexity for below code is O(n). Because, the statements inside for loop executes n times. 
+
+Time complexity for below code is O(n^2)
+ for(int i=0; i<n; i++) {
+   for(int j=0; j<n; j++) {
+      print(val);
+    }
+   } 
+Explanation: The statement inside for loops executes n^2 times.
+
+When i=0: Inner loop executes for n times
+
+When i=1: Inner loop executes for n times
+
+When i=2: Inner loop executes for n times
+
+.
+.
+
+When i=n-1: Inner loop executes for n times.
+
+So the time complexity is O(n*n)  => O(n^2).
+This is all about Big O(worst case) notation. Lets look into Omega and Theta notations with an example.
+
+Take a selection sort technique and measure the time complexity:
+
+ private void sort(int arr[]) { 
+        int n = arr.length; 
+        for (int i = 0; i < n-1; i++) { 
+            // Find the minimum element in unsorted array 
+            for (int j = i+1; j < n; j++) 
+                if (arr[j] < arr[i]) 
+                    swap(i,j,arr);
+        } 
+    } 
+  
+What is the worst case time complexity of above block? ultimately it is O(n^2). 
+
+Then what is average case(theta) time complexity? It is also O(n^2) because we are nowhere reducing the no.of iterations based on any condition. It is always executing n^2 times.
+
+Now lets take a look into the bubble sort.
+
+  private void bubbleSort(int arr[]) { 
+        int n=arr.length;
+        int i, j, temp; 
+        boolean swapped; 
+        for (i = 0; i < n - 1; i++)  { 
+            swapped = false; 
+            for (j = 0; j < n - i - 1; j++)  { 
+                if (arr[j] > arr[j + 1])  { 
+                    // swap arr[j] and arr[j+1] 
+                    swapped = true; 
+                } 
+            }   
+            // IF no two elements were swapped by inner loop, then break 
+            if (swapped == false) 
+                break; 
+        } 
+    } 
+  
+Observe that we have break the outer for loop if no elements got swapped inside inner for loop. It means, input array is already sorted.
+
+** So when array is already sorted, best case time complexity(Omega) is  Ω(n) not  Ω(n^2). ** Worst case and averages cases are O(n^2) and Θ(n^2)
+
+
+----
+Algorithm              Best             Average        Worst
+Selection Sort         Ω(n^2)           Θ(n^2)         O(n^2)
+Bubble Sort            Ω(n)             Θ(n^2)         O(n^2)
+----
