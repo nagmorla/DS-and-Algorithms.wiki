@@ -4,3 +4,6 @@ Linked List is a linear data structure. Linked list elements are ** not stored *
 
 
 -> ** Time complexity of Linked List **
+
+Refer below implementation for details:
+https://github.com/nagmorla/DS-and-Algorithms/blob/master/MyLinkedList.java[SingleLinkedList]
