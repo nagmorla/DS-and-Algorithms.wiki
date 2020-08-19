@@ -5,8 +5,11 @@ Linked List is a linear data structure. Linked list elements are ** not stored *
 
 -> ** Time complexity of Linked List **
 
-  Operation    At Start  At End  At Middle
-  Insertion    O(1)       O(1)   O(n)
+  Operation      At Start  At End  At Middle
+  Insertion       O(1)       O(1)   O(n)
+  Remove          O(1)       O(n)   O(n)
+  Search          O(n)       O(n)   O(n)
+  Get(index)      O(1)       O(1)   O(n)
 
 Refer below implementation for details:
 https://github.com/nagmorla/DS-and-Algorithms/blob/master/MyLinkedList.java[SingleLinkedList]
