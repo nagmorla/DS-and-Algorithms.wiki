@@ -14,5 +14,10 @@ Similarly, for delete operation since we have previous as well as next pointers,
 Since there is an extra pointer in the doubly linked list i.e. the previous pointer, additional memory space is required to store this pointer along with the next pointer and data item.
 All the operations like addition, deletion, etc. require that both previous and next pointers are manipulated thus imposing operational overhead.
 
+ Access/Search : O(n)
+ Insertion Header/Tail :  O(1) 
+ Insertion at specific Position :  O(n) 
 
+ remove Header/Tail :  O(1) 
+ remove at specific Position :  O(n) 
 
