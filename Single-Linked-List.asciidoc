@@ -14,7 +14,5 @@ In JAVA, Array index always starts with zero reason is... Java is backed by C la
   Get(index)      O(1)       O(1)   O(n)
 
 Refer below implementation for details:
-https://github.com/nagmorla/DS-and-Algorithms/blob/master/MyLinkedList.java[SingleLinkedList]
+https://github.com/nagmorla/DS-and-Algorithms/blob/master/SingleLinkedList.java[SingleLinkedList]
 
-
-image::https://drive.google.com/file/d/1vjaIw8tbINPvgB3bOifQw3RPHhQUxaO1/view?usp=sharing[Diagram]
