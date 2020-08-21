@@ -83,3 +83,30 @@ Algorithm              Best             Average        Worst
 Selection Sort         Ω(n^2)           Θ(n^2)         O(n^2)
 Bubble Sort            Ω(n)             Θ(n^2)         O(n^2)
 ----
+
+
+
+
+-> ** Time complexity of Single Linked List **
+
+  Operation      At Start  At End  At Middle
+  Insertion       O(1)       O(1)   O(n)
+  Remove          O(1)       O(n)   O(n)
+  Search          O(n)       O(n)   O(n)
+  Get(index)      O(1)       O(1)   O(n)
+
+
+-> ** Time complexity of Stack(Array Backed) **
+
+  Operation      At Top     At Bottom  At Middle
+  Push            O(1)       O(n)      O(n)
+  Pop/Peek        O(1)       xxx       xxx
+  Search          O(n)       O(n)      O(n)
+
+-> ** Time complexity of Queue(Backed by Single Linked List) **
+
+  Operation      At Head  At Tail  At Middle
+  Add             O(1)       O(1)   O(n)
+  Remove          O(1)       O(n)   O(n)
+  Search          O(n)       O(n)   O(n)
+
