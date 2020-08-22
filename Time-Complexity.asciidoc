@@ -110,3 +110,9 @@ Bubble Sort            Ω(n)             Θ(n^2)         O(n^2)
   Remove          O(1)       O(n)   O(n)
   Search          O(n)       O(n)   O(n)
 
+
+-> ** Time complexity of CircularQueue(Backed by Array) **
+
+  Operation      Enqueue(End/Rear)  Dequeue(Front)  Contains
+  Enqueue         O(1)                 O(1)          O(n)
+
