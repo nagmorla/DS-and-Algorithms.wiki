@@ -6,6 +6,7 @@ Proposed learning path for ...
   System Design
   Documentation
   Data structures and Algorithms 
+  Java Memory Model in Java8/Java9
 
 
 **Data Structures:**
